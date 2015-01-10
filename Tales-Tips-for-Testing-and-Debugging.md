@@ -46,7 +46,7 @@ Using the header override as an example, the following will start a service that
 Command-line overrides provide a convenient way to test changes to the configuration or to temporarily change how a service behaves for the purpose of testing or debugging.
 
 ###Additional tips
-When I have a moment there are plenty of tips to document including:
+The following are some tips I'd like to flush out in the future:
 * Using the config contract to verify your configuration
 * Using the status contract to monitor service execution
 * Temporarily setting the acceptable HTTP verbs on resources contracts to include GET so that the contract method can be run from a browser.
