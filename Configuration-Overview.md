@@ -36,3 +36,6 @@ For maps, the underlying strings must be a series of map entries wrapped in squa
 * The `ConfigurationManager` caches settings. The first request for a setting will find the setting amongst the sources and then the `ConfigurationManager` caches it. Subsequent requests for the setting will return the cached result only.
 * As mentioned, the underlying setting data expected by the source types Tales provides is a string. The first request, based on the type requested (e.g. string, integer etc.), binds the setting to that type. The underlying setting value is converted to the correct type and if the data cannot be converted correctly a `ConfigurationException` is thrown. Since the setting is cached, once a setting has been loaded and cached a `ConfigurationException` is thrown if the setting is requested again but for a different type.
 * To aid debugging, the `ConfigurationManager` tracks which source provided the setting and tracks how many times a setting was requested. The `ConfigurationManager.getLoadSetting(..)` and `ConfigurationManager.getAllLoadedSettings()` will retrieve the information.
+
+###Creating your own `ConfigurationSource`
+The current recommendation is to look at the source code for the three source type Tales includes. 
