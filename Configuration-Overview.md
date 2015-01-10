@@ -38,4 +38,4 @@ For maps, the underlying strings must be a series of map entries wrapped in squa
 * To aid debugging, the `ConfigurationManager` tracks which source provided the setting and tracks how many times a setting was requested. The `ConfigurationManager.getLoadSetting(..)` and `ConfigurationManager.getAllLoadedSettings()` will retrieve the information.
 
 ###Creating your own `ConfigurationSource`
-The current recommendation is to look at the source code for the three source type Tales includes. 
+The current recommendation is to look at the source code for the three source types Tales includes. 
