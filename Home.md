@@ -5,5 +5,5 @@ While the [repository root page](https://github.com/Talvish/Tales) provides a gr
 * [Configuration in Services](https://github.com/Talvish/Tales/wiki/Configuration-in-Services)
 
 ##Miscellaneous
-* Tales tips to aid your debugging
+* [Tales Tips for Testing and Debugging](https://github.com/Talvish/Tales/wiki/Tales-Tips-for-Testing-and-Debugging)
 
