@@ -1,4 +1,4 @@
-While the [repository root page](https://github.com/Talvish/Tales) provides a great overview of Tales, over time I aspire to document its complete inner details and capabilities and this page will act as the table of contents.
+While the [repository root page](https://github.com/Talvish/Tales) provides a great overview of Tales, over time I aspire to document the complete inner details and capabilities of Tales and this page will act as the table of contents.
 
 ##Configuration Page
 * [Configuration Overview](https://github.com/Talvish/Tales/wiki/Configuration-Overview)
